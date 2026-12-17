@@ -24,9 +24,15 @@ This plugin allows you to use the Monext payment system with a Prestashop ecomme
 
 This plugin integrate with native Prestashop orders' workflow and provides the following features:
 It allows you to:
-* Do offsite payment on a payment page hosted by Monext.
+* Embedded Payment / Integrated Checkout.
+* Hosted Payment Page / Redirect.
 * Cancel payments.
 * Refund payments.
+* One-click payment with a digital wallet.
+* Payment in installments and Subscription payment.
+* Smartdisplay.
+* Customize the Pay button.
+* Local, European and international payment methods.
 
 ### Supported payment methods
 
@@ -50,7 +56,6 @@ See https://addons.prestashop.com/fr/content/21-howto
 Manual process
 * Download the zip packaged module monext-prestashop-x.x.x.zip from [Releases screen](https://github.com/Monext/monext-prestashop/releases)</li>
 * Upload downloaded package into the module manager screen in Prestashop back office.
-
 
 
 ## Configuration
@@ -82,7 +87,7 @@ Here are the main configuration fields for the payment method:
 ## Additional resources for developers
 
 To learn more about how the API used by the plugin and how to modify or use Prestashop with it to fit your needs:
-* [Prestashop Plugin Monext documentation](https://docs.monext.fr/display/DT/Prestashop+8.x+plugin)
+* [Prestashop Plugin Monext documentation](https://docs.monext.fr/spaces/DT/pages/941398824/Plugin+Prestashop)
 * [Monext API documentation](https://api-docs.retail.monext.com/reference/getting-started-with-your-api)
 * [Prestashop developer documentation](https://devdocs.prestashop-project.org/)
 
