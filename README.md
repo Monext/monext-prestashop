@@ -102,3 +102,8 @@ If you want to contact us, the best way is through [this page on our website](ht
 We guarantee that we answer as soon as we can!
 
 If you need support you can also directly check our FAQ section and contact us [on the support page](https://support.payline.com/hc/fr).
+
+Disclaimer
+
+Support is provided exclusively for the standard version of the plugin, without any custom modifications.
+Before reporting an issue, please ensure that it can be reproduced on a clean PrestaShop installation. This verification helps identify whether the problem originates from the plugin itself or from external factors, such as custom developments or third-party modules.
