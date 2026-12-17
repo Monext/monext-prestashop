@@ -107,3 +107,4 @@ Disclaimer
 
 Support is provided exclusively for the standard version of the plugin, without any custom modifications.
 Before reporting an issue, please ensure that it can be reproduced on a clean PrestaShop installation. This verification helps identify whether the problem originates from the plugin itself or from external factors, such as custom developments or third-party modules.
+
