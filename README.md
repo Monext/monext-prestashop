@@ -34,6 +34,13 @@ It allows you to:
 * Customize the Pay button.
 * Local, European and international payment methods.
 
+### Payment Integration Modes
+
+The Monext PrestaShop plugin supports two payment integration modes:
+
+* Embedded Payment (InShop / Integrated Checkout): Customers complete their payments directly within the merchant's PrestaShop checkout, without being redirected to an external payment page.
+* Hosted Payment Page (Redirect): Customers complete their payments on a secure payment page hosted by Monext.
+
 ### Supported payment methods
 
 This plugin supports the several payment methods.
@@ -108,7 +115,7 @@ We guarantee that we answer as soon as we can!
 
 If you need support you can also directly check our FAQ section and contact us [on the support page](https://support.payline.com/hc/fr).
 
-Disclaimer
+## Disclaimer
 
 Support is provided exclusively for the standard version of the plugin, without any custom modifications.
 Before reporting an issue, please ensure that it can be reproduced on a clean PrestaShop installation. This verification helps identify whether the problem originates from the plugin itself or from external factors, such as custom developments or third-party modules.
